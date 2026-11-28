@@ -1,40 +1,52 @@
-# Hi, I'm Felipe Madison 👋
+<p align="right">
+  <a href="./README.md">pt-BR</a> · <strong>EN</strong>
+</p>
 
-[🇧🇷 Português](README.md) · 🇺🇸 English
+<p align="center">
+  <a href="https://github.com/FelipeMadson">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-en-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-en-light.svg" />
+      <img alt="Felipe Madison — Applied AI Systems, RAG &amp; Full-Stack Engineering" src="./assets/hero-en-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-I'm finishing my degree in **Internet Systems Technology at IFB** and looking for my first **junior or trainee** role in software development: backend, full stack, Python, TypeScript and applied AI.
+I build verifiable citation retrieval systems and service operations tools — applying AI with discipline, deterministic code verification, and human review where decisions carry real accountability.
 
-## Stack
+### What I build
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/SQL%20%2F%20PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/FelipeMadson/doc-citavel-rag">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-doc-citavel-en-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-doc-citavel-en-light.svg" />
+          <img alt="Doc Citável" src="./assets/card-doc-citavel-en-dark.svg" width="100%" />
+        </picture>
+      </a>
+      <br />
+      <strong><a href="https://github.com/FelipeMadson/doc-citavel-rag">Doc Citável</a></strong>
+      <br />
+      <sub>Ask a regulation and get an article-cited answer, with every citation verified in code.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/FelipeMadson/chamados-sla">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-chamados-sla-en-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-chamados-sla-en-light.svg" />
+          <img alt="Chamados SLA" src="./assets/card-chamados-sla-en-dark.svg" width="100%" />
+        </picture>
+      </a>
+      <br />
+      <strong><a href="https://github.com/FelipeMadson/chamados-sla">Chamados SLA</a></strong> · <a href="https://felipemadson.github.io/chamados-sla/">Live Demo</a>
+      <br />
+      <sub>Prioritize support queues by real breach risk and draft answers from team docs, always with human review.</sub>
+    </td>
+  </tr>
+</table>
 
-- **Languages and backend:** Python, FastAPI, SQL/PostgreSQL, TypeScript, Node.js
-- **Frontend:** React
-- **Testing:** pytest, Vitest, Playwright
-- **Infra and CI:** Docker, GitHub Actions
-- **Applied AI:** LLMs, RAG
-
-## Featured project
-
-### [Chamados SLA](https://github.com/FelipeMadson/chamados-sla)
-
-Ticket management system with SLA deadline tracking. [Live demo](https://felipemadson.github.io/chamados-sla/).
-
-- 52 API tests with 95.99% coverage
-- 43 UI tests
-- Playwright end-to-end tests
-- CI on GitHub Actions
-
-<!-- NEXT PROJECTS: add new featured projects here, same format as above. -->
-
-## Contact
-
-- LinkedIn: [felipe-madison](https://www.linkedin.com/in/felipe-madison/)
-- Email: [felipemadson190@gmail.com](mailto:felipemadson190@gmail.com)
+<p align="left">
+  <a href="https://www.linkedin.com/in/felipe-madison/">LinkedIn</a> · <a href="mailto:felipemadson190@gmail.com">felipemadson190@gmail.com</a>
+</p>

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="880" height="184" role="img" aria-label="Chamados SLA — Organize filas de suporte por risco real de atraso e sugira respostas da documentação da equipe, sempre com revisão humana.">
+  <title>Chamados SLA — FelipeMadson/chamados-sla</title>
+  <style>
+    .font-sans {
+      font-family: 'Geist Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .font-serif {
+      font-family: 'Newsreader', 'Playfair Display', Georgia, 'Times New Roman', Times, serif;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', 'Geist Mono Variable', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    @keyframes fillSlaBar {
+      0%, 10% { transform: scaleX(0.35); }
+      45%, 88% { transform: scaleX(1); }
+      100% { transform: scaleX(1); }
+    }
+
+    @keyframes approveReply {
+      0%, 36% { opacity: 0.32; }
+      54%, 92% { opacity: 1; }
+      100% { opacity: 1; }
+    }
+
+    .sla-progress {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: fillSlaBar 6.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+
+    .human-review-pill {
+      animation: approveReply 6.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sla-progress,
+      .human-review-pill {
+        animation: none !important;
+      }
+      .sla-progress { transform: scaleX(1) !important; }
+      .human-review-pill { opacity: 1 !important; }
+    }
+  </style>
+
+  <!-- Bento Card Surface -->
+  <rect x="1" y="1" width="878" height="182" fill="#111113" stroke="rgba(237, 237, 234, 0.22)" stroke-width="1" />
+
+  <!-- Architectural "+" Grid Markers -->
+  <text x="16" y="18" text-anchor="middle" class="font-mono" font-size="10" fill="#52524E">+</text>
+  <text x="524" y="18" text-anchor="middle" class="font-mono" font-size="10" fill="#52524E">+</text>
+  <text x="524" y="174" text-anchor="middle" class="font-mono" font-size="10" fill="#52524E">+</text>
+  <line x1="524" y1="1" x2="524" y2="183" stroke="rgba(237, 237, 234, 0.11)" stroke-width="1" />
+
+  <!-- Fiducial L-Corners -->
+  <g stroke="#FF6A3D" stroke-width="1.6" fill="none">
+    <path d="M 1 14 L 1 1 L 14 1" />
+    <path d="M 866 1 L 879 1 L 879 14" />
+    <path d="M 1 170 L 1 183 L 14 183" />
+    <path d="M 866 183 L 879 183 L 879 170" />
+  </g>
+
+  <!-- Left Column: Product Header, Status Pill & Problem Statement -->
+  <text x="32" y="34" class="font-mono" font-size="10" fill="#787872" letter-spacing="1.4">02 / OPERAÇÃO &amp; PRAZOS</text>
+
+  <rect x="384" y="19" width="116" height="20" rx="2" fill="rgba(255, 106, 61, 0.14)" stroke="rgba(255, 106, 61, 0.42)" stroke-width="1" />
+  <circle cx="396" cy="29" r="2.5" fill="#FF6A3D" />
+  <text x="448" y="33" text-anchor="middle" class="font-mono" font-size="9" font-weight="600" fill="#FF6A3D" letter-spacing="0.8">NO AR · DEMO</text>
+
+  <text x="32" y="68" class="font-serif" font-size="27" font-weight="600" fill="#EDEDEA" letter-spacing="-0.5">Chamados SLA</text>
+  <text x="210" y="66" class="font-mono" font-size="10.5" fill="#787872">FelipeMadson/chamados-sla</text>
+
+  <!-- Problem Statement -->
+  <text x="32" y="98" class="font-sans" font-size="14" fill="#C8C8C2">Organize filas de suporte por risco real de atraso e sugira</text>
+  <text x="32" y="119" class="font-sans" font-size="14" fill="#A1A19B">respostas da documentação da equipe, sempre com revisão humana.</text>
+
+  <!-- Tech Stack Tags -->
+  
+    <rect x="32" y="138" width="66" height="22" rx="2" fill="#0A0A0B" stroke="rgba(237, 237, 234, 0.11)" stroke-width="1" />
+    <text x="65" y="153" text-anchor="middle" class="font-mono" font-size="10" fill="#A1A19B" letter-spacing="0.3">FastAPI</text>
+    <rect x="106" y="138" width="84" height="22" rx="2" fill="#0A0A0B" stroke="rgba(237, 237, 234, 0.11)" stroke-width="1" />
+    <text x="148" y="153" text-anchor="middle" class="font-mono" font-size="10" fill="#A1A19B" letter-spacing="0.3">PostgreSQL</text>
+    <rect x="198" y="138" width="54" height="22" rx="2" fill="#0A0A0B" stroke="rgba(237, 237, 234, 0.11)" stroke-width="1" />
+    <text x="225" y="153" text-anchor="middle" class="font-mono" font-size="10" fill="#A1A19B" letter-spacing="0.3">React</text>
+    <rect x="260" y="138" width="86" height="22" rx="2" fill="#0A0A0B" stroke="rgba(237, 237, 234, 0.11)" stroke-width="1" />
+    <text x="303" y="153" text-anchor="middle" class="font-mono" font-size="10" fill="#A1A19B" letter-spacing="0.3">TypeScript</text>
+
+  <!-- CTA Label -->
+  <text x="388" y="153" class="font-mono" font-size="10.5" font-weight="600" fill="#FF6A3D" letter-spacing="1">CÓDIGO &amp; DEMO ↗</text>
+
+  <!-- Right Column: Live SLA Queue Micro-UI -->
+  <rect x="548" y="24" width="306" height="136" rx="2" fill="#141417" stroke="rgba(237, 237, 234, 0.22)" stroke-width="1" />
+  <line x1="548" y1="50" x2="854" y2="50" stroke="rgba(237, 237, 234, 0.11)" stroke-width="1" />
+
+  <!-- Queue Header -->
+  <circle cx="564" cy="37" r="2.5" fill="#FF6A3D" />
+  <text x="574" y="41" class="font-mono" font-size="9.5" fill="#787872" letter-spacing="1.1">FILA DE SUPORTE · SLA AO VIVO</text>
+
+  <!-- Ticket Row 1 -->
+  <text x="564" y="72" class="font-mono" font-size="10" fill="#EDEDEA">#104 · Em risco · Sugestão pronta</text>
+  <rect x="564" y="80" width="274" height="6" rx="1" fill="rgba(237, 237, 234, 0.11)" />
+  <rect class="sla-progress" x="564" y="80" width="248" height="6" rx="1" fill="#FF6A3D" />
+
+  <!-- Ticket Row 2 -->
+  <text x="564" y="108" class="font-mono" font-size="10" fill="#A1A19B">#108 · No prazo · 94% concluído</text>
+  <rect x="564" y="116" width="120" height="4" rx="1" fill="rgba(237, 237, 234, 0.11)" />
+  <rect x="564" y="116" width="108" height="4" rx="1" fill="#34D399" />
+
+  <!-- Human Review Verification Pill -->
+  <g class="human-review-pill">
+    <rect x="702" y="126" width="138" height="22" rx="2" fill="rgba(52, 211, 153, 0.13)" stroke="#34D399" stroke-width="1" />
+    <text x="771" y="141" text-anchor="middle" class="font-mono" font-size="9.5" font-weight="600" fill="#34D399" letter-spacing="0.3">✓ Revisão humana</text>
+  </g>
+</svg>

@@ -1,40 +1,52 @@
-# Olá, eu sou o Felipe Madison 👋
+<p align="right">
+  <strong>pt-BR</strong> · <a href="./README.en.md">EN</a>
+</p>
 
-🇧🇷 Português · [🇺🇸 English](README.en.md)
+<p align="center">
+  <a href="https://github.com/FelipeMadson">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Felipe Madison — Sistemas de IA Aplicada, RAG &amp; Engenharia Full-Stack" src="./assets/hero-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-Estou finalizando **Tecnologia em Sistemas para Internet no IFB** e busco minha primeira vaga **júnior ou trainee** em desenvolvimento: backend, full stack, Python, TypeScript e IA aplicada.
+Desenvolvo sistemas de busca com citação verificável e automação de operações — usando IA com critério, validação determinística no código e revisão humana onde a decisão exige responsabilidade.
 
-## Stack
+### O que eu construo
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/SQL%20%2F%20PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/FelipeMadson/doc-citavel-rag">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-doc-citavel-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-doc-citavel-light.svg" />
+          <img alt="Doc Citável" src="./assets/card-doc-citavel-dark.svg" width="100%" />
+        </picture>
+      </a>
+      <br />
+      <strong><a href="https://github.com/FelipeMadson/doc-citavel-rag">Doc Citável</a></strong>
+      <br />
+      <sub>Pergunte a um regulamento e receba a resposta citada por artigo, com a citação conferida no código.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/FelipeMadson/chamados-sla">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-chamados-sla-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-chamados-sla-light.svg" />
+          <img alt="Chamados SLA" src="./assets/card-chamados-sla-dark.svg" width="100%" />
+        </picture>
+      </a>
+      <br />
+      <strong><a href="https://github.com/FelipeMadson/chamados-sla">Chamados SLA</a></strong> · <a href="https://felipemadson.github.io/chamados-sla/">Demo</a>
+      <br />
+      <sub>Organize filas de suporte por risco real de atraso e sugira respostas da documentação da equipe, sempre com revisão humana.</sub>
+    </td>
+  </tr>
+</table>
 
-- **Linguagens e backend:** Python, FastAPI, SQL/PostgreSQL, TypeScript, Node.js
-- **Frontend:** React
-- **Testes:** pytest, Vitest, Playwright
-- **Infra e CI:** Docker, GitHub Actions
-- **IA aplicada:** LLMs, RAG
-
-## Projeto em destaque
-
-### [Chamados SLA](https://github.com/FelipeMadson/chamados-sla)
-
-Sistema de gestão de chamados com controle de prazos de SLA. [Ver demo online](https://felipemadson.github.io/chamados-sla/).
-
-- 52 testes de API com 95,99% de cobertura
-- 43 testes de interface
-- Testes e2e com Playwright
-- CI no GitHub Actions
-
-<!-- PRÓXIMOS PROJETOS: adicionar novos projetos em destaque aqui, no mesmo formato acima. -->
-
-## Contato
-
-- LinkedIn: [felipe-madison](https://www.linkedin.com/in/felipe-madison/)
-- E-mail: [felipemadson190@gmail.com](mailto:felipemadson190@gmail.com)
+<p align="left">
+  <a href="https://www.linkedin.com/in/felipe-madison/">LinkedIn</a> · <a href="mailto:felipemadson190@gmail.com">felipemadson190@gmail.com</a>
+</p>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="880" height="184" role="img" aria-label="Doc Citável — Pergunte a um regulamento e receba a resposta citada por artigo, com a citação conferida diretamente no código.">
+  <title>Doc Citável — FelipeMadson/doc-citavel-rag</title>
+  <style>
+    .font-sans {
+      font-family: 'Geist Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .font-serif {
+      font-family: 'Newsreader', 'Playfair Display', Georgia, 'Times New Roman', Times, serif;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', 'Geist Mono Variable', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    @keyframes highlightClause {
+      0%, 12% { transform: scaleX(0); }
+      35%, 88% { transform: scaleX(1); }
+      100% { transform: scaleX(1); }
+    }
+
+    @keyframes pulseConnector {
+      0%, 30% { stroke-dashoffset: 60; opacity: 0.25; }
+      55%, 90% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+
+    @keyframes badgeGlow {
+      0%, 40% { opacity: 0.35; }
+      58%, 92% { opacity: 1; }
+      100% { opacity: 1; }
+    }
+
+    .clause-highlight {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: highlightClause 6.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+
+    .citation-connector {
+      stroke-dasharray: 4 4;
+      animation: pulseConnector 6.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+
+    .citation-check {
+      animation: badgeGlow 6.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .clause-highlight,
+      .citation-connector,
+      .citation-check {
+        animation: none !important;
+      }
+      .clause-highlight { transform: scaleX(1) !important; }
+      .citation-check { opacity: 1 !important; }
+    }
+  </style>
+
+  <!-- Bento Card Surface (kc1t.com/pt-br "O que eu construo" + Portfolio Fiducial L-corners) -->
+  <rect x="1" y="1" width="878" height="182" fill="#111113" stroke="rgba(237, 237, 234, 0.22)" stroke-width="1" />
+
+  <!-- Architectural "+" Grid Markers -->
+  <text x="16" y="18" text-anchor="middle" class="font-mono" font-size="10" fill="#52524E">+</text>
+  <text x="524" y="18" text-anchor="middle" class="font-mono" font-size="10" fill="#52524E">+</text>
+  <text x="524" y="174" text-anchor="middle" class="font-mono" font-size="10" fill="#52524E">+</text>
+  <line x1="524" y1="1" x2="524" y2="183" stroke="rgba(237, 237, 234, 0.11)" stroke-width="1" />
+
+  <!-- Fiducial L-Corners -->
+  <g stroke="#60A5FA" stroke-width="1.6" fill="none">
+    <path d="M 1 14 L 1 1 L 14 1" />
+    <path d="M 866 1 L 879 1 L 879 14" />
+    <path d="M 1 170 L 1 183 L 14 183" />
+    <path d="M 866 183 L 879 183 L 879 170" />
+  </g>
+
+  <!-- Left Column: Product Header, Status Pill & Problem Statement -->
+  <text x="32" y="34" class="font-mono" font-size="10" fill="#787872" letter-spacing="1.4">01 / RAG &amp; DOCUMENTOS</text>
+
+  <rect x="364" y="19" width="136" height="20" rx="2" fill="rgba(96, 165, 250, 0.13)" stroke="rgba(96, 165, 250, 0.38)" stroke-width="1" />
+  <circle cx="376" cy="29" r="2.5" fill="#60A5FA" />
+  <text x="438" y="33" text-anchor="middle" class="font-mono" font-size="9" font-weight="600" fill="#60A5FA" letter-spacing="0.8">CITAÇÃO CONFERIDA</text>
+
+  <text x="32" y="68" class="font-serif" font-size="27" font-weight="600" fill="#EDEDEA" letter-spacing="-0.5">Doc Citável</text>
+  <text x="178" y="66" class="font-mono" font-size="10.5" fill="#787872">FelipeMadson/doc-citavel-rag</text>
+
+  <!-- Problem Statement -->
+  <text x="32" y="98" class="font-sans" font-size="14" fill="#C8C8C2">Pergunte a um regulamento e receba a resposta citada por artigo,</text>
+  <text x="32" y="119" class="font-sans" font-size="14" fill="#A1A19B">com a citação conferida diretamente no código.</text>
+
+  <!-- Tech Stack Tags -->
+  
+    <rect x="32" y="138" width="58" height="22" rx="2" fill="#0A0A0B" stroke="rgba(237, 237, 234, 0.11)" stroke-width="1" />
+    <text x="61" y="153" text-anchor="middle" class="font-mono" font-size="10" fill="#A1A19B" letter-spacing="0.3">Python</text>
+    <rect x="98" y="138" width="68" height="22" rx="2" fill="#0A0A0B" stroke="rgba(237, 237, 234, 0.11)" stroke-width="1" />
+    <text x="132" y="153" text-anchor="middle" class="font-mono" font-size="10" fill="#A1A19B" letter-spacing="0.3">FastAPI</text>
+    <rect x="174" y="138" width="50" height="22" rx="2" fill="#0A0A0B" stroke="rgba(237, 237, 234, 0.11)" stroke-width="1" />
+    <text x="199" y="153" text-anchor="middle" class="font-mono" font-size="10" fill="#A1A19B" letter-spacing="0.3">RAG</text>
+    <rect x="232" y="138" width="142" height="22" rx="2" fill="#0A0A0B" stroke="rgba(237, 237, 234, 0.11)" stroke-width="1" />
+    <text x="303" y="153" text-anchor="middle" class="font-mono" font-size="10" fill="#A1A19B" letter-spacing="0.3">Auditoria de citação</text>
+
+  <!-- CTA Label -->
+  <text x="404" y="153" class="font-mono" font-size="10.5" font-weight="600" fill="#60A5FA" letter-spacing="1">VER CÓDIGO ↗</text>
+
+  <!-- Right Column: "Papel de Gabinete" Live Citation Micro-UI -->
+  <rect x="548" y="24" width="306" height="136" rx="2" fill="#141417" stroke="rgba(237, 237, 234, 0.22)" stroke-width="1" />
+  <line x1="548" y1="50" x2="854" y2="50" stroke="rgba(237, 237, 234, 0.11)" stroke-width="1" />
+
+  <!-- Mini Document Header -->
+  <circle cx="564" cy="37" r="2.5" fill="#60A5FA" />
+  <text x="574" y="41" class="font-mono" font-size="9.5" fill="#787872" letter-spacing="1.1">REGULAMENTO · ART. 14, § 2º</text>
+
+  <!-- Document Lines + Animated Highlighter on Art. 14 -->
+  <rect x="564" y="64" width="160" height="5" rx="1" fill="rgba(237, 237, 234, 0.16)" />
+
+  <!-- Highlighted Regulation Clause -->
+  <rect class="clause-highlight" x="562" y="77" width="218" height="20" rx="2" fill="rgba(252, 232, 131, 0.22)" />
+  <text x="568" y="91" class="font-serif" font-size="11.5" font-style="italic" fill="#EDEDEA">“§ 2º A resposta citará o artigo exato...”</text>
+
+  <rect x="564" y="106" width="136" height="5" rx="1" fill="rgba(237, 237, 234, 0.16)" />
+
+  <!-- Animated Connector from Clause to Verified Code Citation -->
+  <path class="citation-connector" d="M 668 99 L 668 136 L 702 136" fill="none" stroke="#60A5FA" stroke-width="1.3" />
+
+  <!-- Query label -->
+  <text x="564" y="140" class="font-mono" font-size="9.5" fill="#A1A19B">Consulta → Artigo verificado</text>
+
+  <!-- Verified Article Badge -->
+  <g class="citation-check">
+    <rect x="706" y="125" width="134" height="22" rx="2" fill="rgba(96, 165, 250, 0.13)" stroke="rgba(96, 165, 250, 0.38)" stroke-width="1" />
+    <text x="773" y="140" text-anchor="middle" class="font-mono" font-size="9.5" font-weight="600" fill="#60A5FA" letter-spacing="0.4">✓ Art. 14 conferido</text>
+  </g>
+</svg>
