@@ -46,4 +46,4 @@ Software developer based in **Brasília, Brazil**, focused on backend, web inter
 
 ### Contact
 
-<a href="https://www.linkedin.com/in/felipe-madison/">LinkedIn</a> · <a href="mailto:felipemadson190@gmail.com">felipemadson190@gmail.com</a>
+<a href="https://felipemadson.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/felipe-madison/">LinkedIn</a> · <a href="mailto:felipemadson190@gmail.com">felipemadson190@gmail.com</a>

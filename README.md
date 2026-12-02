@@ -46,4 +46,4 @@ Desenvolvedor de software em **Brasília, DF**, focado em backend, interfaces we
 
 ### Contato
 
-<a href="https://www.linkedin.com/in/felipe-madison/">LinkedIn</a> · <a href="mailto:felipemadson190@gmail.com">felipemadson190@gmail.com</a>
+<a href="https://felipemadson.github.io/">Portfólio</a> · <a href="https://www.linkedin.com/in/felipe-madison/">LinkedIn</a> · <a href="mailto:felipemadson190@gmail.com">felipemadson190@gmail.com</a>
