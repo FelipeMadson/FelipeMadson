@@ -3,64 +3,56 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/FelipeMadson">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-en-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-en-light.svg" />
-      <img alt="Felipe Madison — Applied AI Systems, RAG &amp; Full-Stack Engineering" src="./assets/hero-en-dark.svg" width="100%" />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,100:FF6A3D&height=115&section=header" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A3D,100:FFA07A&height=115&section=header" />
+    <img alt="Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,100:FF6A3D&height=115&section=header" width="100%" />
+  </picture>
 </p>
 
-I build verifiable citation retrieval systems and service operations tools — applying AI with discipline, deterministic code verification, and human review where decisions carry real accountability.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=800&color=FF6A3D&center=true&vCenter=true&width=640&lines=Backend%2C+APIs+and+PostgreSQL.;TypeScript+and+React+interfaces.;Applied+AI+with+verified+citations." alt="Felipe Madison" />
+</p>
 
-### Focus & stack
+### About
 
-- **Python & FastAPI**: REST APIs with relational modeling, SLA rules, authentication, and automated test suites.
-- **TypeScript, React & Next.js**: responsive, keyboard-accessible interfaces with carefully handled real states.
-- **PostgreSQL & pgvector**: hybrid search (`tsvector` + vector RRF), versioned migrations, and query isolation.
-- **Applied AI & Quality**: code-verified RAG citations, reproducible evaluations, Docker, and GitHub Actions CI.
+Software developer based in **Brasília, Brazil**, focused on backend, web interfaces, and applied AI.
 
-### What I build
+- **Python / FastAPI**: REST APIs, relational modeling, and automated tests
+- **TypeScript / React / Next.js**: web interfaces and API integration
+- **PostgreSQL / pgvector**: SQL, migrations, and hybrid search
+- **Docker / GitHub Actions**: reproducible setups and CI
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/FelipeMadson/doc-citavel-rag">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-doc-citavel-en-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-doc-citavel-en-light.svg" />
-          <img alt="Doc Citável" src="./assets/card-doc-citavel-en-dark.svg" width="100%" />
-        </picture>
-      </a>
-      <br />
-      <strong><a href="https://github.com/FelipeMadson/doc-citavel-rag">Doc Citável</a></strong>
-      <br />
-      <sub>Ask a regulation and get an article-cited answer, with every citation verified in code.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/FelipeMadson/chamados-sla">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-chamados-sla-en-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-chamados-sla-en-light.svg" />
-          <img alt="Chamados SLA" src="./assets/card-chamados-sla-en-dark.svg" width="100%" />
-        </picture>
-      </a>
-      <br />
-      <strong><a href="https://github.com/FelipeMadson/chamados-sla">Chamados SLA</a></strong> · <a href="https://felipemadson.github.io/chamados-sla/">Live Demo</a>
-      <br />
-      <sub>Prioritize support queues by real breach risk and draft answers from team docs, always with human review.</sub>
-    </td>
-  </tr>
-</table>
+### Stack
 
-### Verifiable evidence
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,fastapi,nodejs,postgres,docker,git&theme=dark&perline=10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,fastapi,nodejs,postgres,docker,git&theme=light&perline=10" />
+  <img alt="Python, TypeScript, JavaScript, React, Next.js, FastAPI, Node.js, PostgreSQL, Docker, Git" src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,fastapi,nodejs,postgres,docker,git&theme=dark&perline=10" />
+</picture>
 
-| Project | Measured outcome | Source |
+### Projects
+
+| Project | Description | Stack |
 |---|---|---|
-| **Doc Citável** | `94.4%` recall@5 (`34/36`), `72.2%` exact-article citation, and `100%` abstention (`8/8`) on the test set; per-PDF filtering eliminated cross-document leaks on the IFCE control corpus (`2/10 → 0/10`) | [eval/resultados.md](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md) |
-| **Chamados SLA** | `52` API tests (`95.99%` coverage on PostgreSQL), `43` UI tests, Playwright E2E flow, and security checks (`ruff`, `mypy`, `bandit`, `pip-audit`) in CI | [Actions](https://github.com/FelipeMadson/chamados-sla/actions) · [Live Demo](https://felipemadson.github.io/chamados-sla/) |
+| [Doc Citável](https://github.com/FelipeMadson/doc-citavel-rag) | Search over regulations and PDFs with code-verified article citations ([evaluation](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md)) | TypeScript, Next.js, PostgreSQL, pgvector |
+| [Chamados SLA](https://github.com/FelipeMadson/chamados-sla) | Support queue prioritized by SLA deadline with draft replies and human review ([live demo](https://felipemadson.github.io/chamados-sla/)) | Python, FastAPI, PostgreSQL, React, Docker |
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/felipe-madison/">LinkedIn</a> · <a href="mailto:felipemadson190@gmail.com">felipemadson190@gmail.com</a>
+### GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.anuraghazra1.vercel.app/api?username=FelipeMadson&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=FF6A3D&icon_color=FF6A3D&text_color=c9d1d9&ring_color=FF6A3D" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.anuraghazra1.vercel.app/api?username=FelipeMadson&show_icons=true&hide_border=true&include_all_commits=true&bg_color=ffffff&title_color=FF6A3D&icon_color=FF6A3D&text_color=24292f&ring_color=FF6A3D" />
+    <img height="165" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=FelipeMadson&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=FF6A3D&icon_color=FF6A3D&text_color=c9d1d9&ring_color=FF6A3D" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=FelipeMadson&hide_border=true&background=0d1117&ring=FF6A3D&fire=FF6A3D&currStreakLabel=FF6A3D&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=FelipeMadson&hide_border=true&background=ffffff&ring=FF6A3D&fire=FF6A3D&currStreakLabel=FF6A3D&sideLabels=24292f&currStreakNum=24292f&sideNums=24292f&dates=57606a" />
+    <img height="165" src="https://streak-stats.demolab.com?user=FelipeMadson&hide_border=true&background=0d1117&ring=FF6A3D&fire=FF6A3D&currStreakLabel=FF6A3D&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+  </picture>
 </p>
+
+### Contact
+
+<a href="https://www.linkedin.com/in/felipe-madison/">LinkedIn</a> · <a href="mailto:felipemadson190@gmail.com">felipemadson190@gmail.com</a>
