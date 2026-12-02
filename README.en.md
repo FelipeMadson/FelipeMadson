@@ -4,9 +4,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,100:FF6A3D&height=115&section=header" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A3D,100:FFA07A&height=115&section=header" />
-    <img alt="Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,100:FF6A3D&height=115&section=header" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:18181B%2C100:FF6A3D&height=115&section=header" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A3D%2C100:FFA07A&height=115&section=header" />
+    <img alt="Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B%2C100:FF6A3D&height=115&section=header" width="100%" />
   </picture>
 </p>
 
@@ -26,9 +26,9 @@ Software developer based in **Brasília, Brazil**, focused on backend, web inter
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,fastapi,nodejs,postgres,docker,git&theme=dark&perline=10" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,fastapi,nodejs,postgres,docker,git&theme=light&perline=10" />
-  <img alt="Python, TypeScript, JavaScript, React, Next.js, FastAPI, Node.js, PostgreSQL, Docker, Git" src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,fastapi,nodejs,postgres,docker,git&theme=dark&perline=10" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=dark&perline=10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=light&perline=10" />
+  <img alt="Python, TypeScript, JavaScript, React, Next.js, FastAPI, Node.js, PostgreSQL, Docker, Git" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=dark&perline=10" />
 </picture>
 
 ### Projects
