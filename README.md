@@ -33,6 +33,13 @@ Desenvolvedor de software em **Brasília, DF**, focado em backend, interfaces we
 
 ### Projetos
 
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/project-showcase-mobile-poster.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-showcase-desktop-poster.png" />
+  <source media="(max-width: 600px)" srcset="./assets/project-showcase-mobile.gif" />
+  <img src="./assets/project-showcase-desktop.gif" alt="Apresentação animada dos projetos Doc Citável, PG Explain Lens e Chamados SLA, com telas reais e mudanças de estado." width="100%" />
+</picture>
+
 #### [Doc Citável](https://github.com/FelipeMadson/doc-citavel-rag) · [Demo](https://doc-citavel-rag.vercel.app/) · [Avaliação](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md)
 
 Busca em regulamentos e PDFs com citações por artigo conferidas em código. `Next.js` · `TypeScript` · `PostgreSQL` · `pgvector`

@@ -33,6 +33,13 @@ Software developer based in **Brasília, Brazil**, focused on backend, web inter
 
 ### Projects
 
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/project-showcase-mobile-poster.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-showcase-desktop-poster.png" />
+  <source media="(max-width: 600px)" srcset="./assets/project-showcase-mobile.gif" />
+  <img src="./assets/project-showcase-desktop.gif" alt="Animated showcase of Doc Citável, PG Explain Lens, and Chamados SLA, showing real application screens and transitions." width="100%" />
+</picture>
+
 #### [Doc Citável](https://github.com/FelipeMadson/doc-citavel-rag) · [Live demo](https://doc-citavel-rag.vercel.app/) · [Evaluation](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md)
 
 Search across regulations and PDFs with article citations verified in code. `Next.js` · `TypeScript` · `PostgreSQL` · `pgvector`
