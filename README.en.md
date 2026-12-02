@@ -2,16 +2,14 @@
   <a href="./README.md">pt-BR</a> · <strong>EN</strong>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:18181B%2C100:FF6A3D&height=115&section=header" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A3D%2C100:FFA07A&height=115&section=header" />
-    <img alt="Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B%2C100:FF6A3D&height=115&section=header" width="100%" />
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Felipe Madison" src="./assets/header-dark.svg" width="100%" />
+</picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=800&color=FF6A3D&center=true&vCenter=true&width=640&lines=Backend%2C+APIs+and+PostgreSQL.;TypeScript+and+React+interfaces.;Applied+AI+with+verified+citations." alt="Felipe Madison" />
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=800&color=FF6A3D&center=false&vCenter=true&width=640&lines=Backend%2C+APIs+and+PostgreSQL.;TypeScript+and+React+interfaces.;Applied+AI+with+verified+citations." alt="Backend, APIs and PostgreSQL; TypeScript and React interfaces; Applied AI with verified citations." />
 </p>
 
 ### About
