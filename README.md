@@ -24,6 +24,8 @@ Desenvolvedor de software em **Brasília, DF**, focado em backend, interfaces we
 ### Stack
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=dark&perline=5" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=light&perline=5" />
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=dark&perline=10" />
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=light&perline=10" />
   <img alt="Python, TypeScript, JavaScript, React, Next.js, FastAPI, Node.js, PostgreSQL, Docker, Git" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=dark&perline=10" />
@@ -31,13 +33,19 @@ Desenvolvedor de software em **Brasília, DF**, focado em backend, interfaces we
 
 ### Projetos
 
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [Doc Citável](https://github.com/FelipeMadson/doc-citavel-rag) | Busca em regulamentos e PDFs com citação por artigo conferida em código ([demo](https://doc-citavel-rag.vercel.app/) · [avaliação](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md)) | TypeScript, Next.js, PostgreSQL, pgvector |
-| [PG Explain Lens](https://github.com/FelipeMadson/pg-explain-lens) | Explorador visual client-side de planos `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` do PostgreSQL com detecção de gargalos e comparação antes/depois ([demo](https://felipemadson.github.io/pg-explain-lens/)) | TypeScript, React, Vite, Zod, Vitest |
-| [Chamados SLA](https://github.com/FelipeMadson/chamados-sla) | Fila de atendimento priorizada por prazo de SLA com rascunho de resposta e revisão humana ([demo](https://felipemadson.github.io/chamados-sla/)) | Python, FastAPI, PostgreSQL, React, Docker |
+#### [Doc Citável](https://github.com/FelipeMadson/doc-citavel-rag) · [Demo](https://doc-citavel-rag.vercel.app/) · [Avaliação](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md)
 
-### GitHub Stats
+Busca em regulamentos e PDFs com citações por artigo conferidas em código. `Next.js` · `TypeScript` · `PostgreSQL` · `pgvector`
+
+#### [PG Explain Lens](https://github.com/FelipeMadson/pg-explain-lens) · [Demo](https://felipemadson.github.io/pg-explain-lens/)
+
+Explora planos `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` do PostgreSQL, aponta gargalos e compara execuções. `React` · `TypeScript` · `Zod` · `Vitest`
+
+#### [Chamados SLA](https://github.com/FelipeMadson/chamados-sla) · [Demo](https://felipemadson.github.io/chamados-sla/)
+
+Prioriza chamados pelo prazo de SLA, com rascunho de resposta e revisão humana. `Python` · `FastAPI` · `PostgreSQL` · `React`
+
+### Atividade no GitHub
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />

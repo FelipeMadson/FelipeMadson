@@ -24,6 +24,8 @@ Software developer based in **Brasília, Brazil**, focused on backend, web inter
 ### Stack
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=dark&perline=5" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=light&perline=5" />
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=dark&perline=10" />
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=light&perline=10" />
   <img alt="Python, TypeScript, JavaScript, React, Next.js, FastAPI, Node.js, PostgreSQL, Docker, Git" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Creact%2Cnextjs%2Cfastapi%2Cnodejs%2Cpostgres%2Cdocker%2Cgit&theme=dark&perline=10" />
@@ -31,13 +33,19 @@ Software developer based in **Brasília, Brazil**, focused on backend, web inter
 
 ### Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| [Doc Citável](https://github.com/FelipeMadson/doc-citavel-rag) | Search over regulations and PDFs with code-verified article citations ([live demo](https://doc-citavel-rag.vercel.app/) · [evaluation](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md)) | TypeScript, Next.js, PostgreSQL, pgvector |
-| [PG Explain Lens](https://github.com/FelipeMadson/pg-explain-lens) | Client-side visual explorer for PostgreSQL `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` plans with bottleneck detection and before/after comparison ([live demo](https://felipemadson.github.io/pg-explain-lens/)) | TypeScript, React, Vite, Zod, Vitest |
-| [Chamados SLA](https://github.com/FelipeMadson/chamados-sla) | Support queue prioritized by SLA deadline with draft replies and human review ([live demo](https://felipemadson.github.io/chamados-sla/)) | Python, FastAPI, PostgreSQL, React, Docker |
+#### [Doc Citável](https://github.com/FelipeMadson/doc-citavel-rag) · [Live demo](https://doc-citavel-rag.vercel.app/) · [Evaluation](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md)
 
-### GitHub Stats
+Search across regulations and PDFs with article citations verified in code. `Next.js` · `TypeScript` · `PostgreSQL` · `pgvector`
+
+#### [PG Explain Lens](https://github.com/FelipeMadson/pg-explain-lens) · [Live demo](https://felipemadson.github.io/pg-explain-lens/)
+
+Explore PostgreSQL `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` plans, spot bottlenecks, and compare executions. `React` · `TypeScript` · `Zod` · `Vitest`
+
+#### [Chamados SLA](https://github.com/FelipeMadson/chamados-sla) · [Live demo](https://felipemadson.github.io/chamados-sla/)
+
+Prioritize support requests by SLA deadline, with draft replies and human review. `Python` · `FastAPI` · `PostgreSQL` · `React`
+
+### GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-en-dark.svg" />
