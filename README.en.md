@@ -33,7 +33,7 @@ Software developer based in **Brasília, Brazil**, focused on backend, web inter
 
 | Project | Description | Stack |
 |---|---|---|
-| [Doc Citável](https://github.com/FelipeMadson/doc-citavel-rag) | Search over regulations and PDFs with code-verified article citations ([evaluation](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md)) | TypeScript, Next.js, PostgreSQL, pgvector |
+| [Doc Citável](https://github.com/FelipeMadson/doc-citavel-rag) | Search over regulations and PDFs with code-verified article citations ([live demo](https://doc-citavel-rag.vercel.app/) · [evaluation](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md)) | TypeScript, Next.js, PostgreSQL, pgvector |
 | [PG Explain Lens](https://github.com/FelipeMadson/pg-explain-lens) | Client-side visual explorer for PostgreSQL `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` plans with bottleneck detection and before/after comparison ([live demo](https://felipemadson.github.io/pg-explain-lens/)) | TypeScript, React, Vite, Zod, Vitest |
 | [Chamados SLA](https://github.com/FelipeMadson/chamados-sla) | Support queue prioritized by SLA deadline with draft replies and human review ([live demo](https://felipemadson.github.io/chamados-sla/)) | Python, FastAPI, PostgreSQL, React, Docker |
 
