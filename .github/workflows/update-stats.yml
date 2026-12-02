@@ -1,0 +1,35 @@
+name: Update Profile Stats
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate stats SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_LOGIN: FelipeMadson
+        run: python scripts/generate_stats.py
+
+      - name: Commit updated stats
+        run: |
+          git config user.name "Felipe Madison"
+          git config user.email "160553421+FelipeMadson@users.noreply.github.com"
+          git add assets/stats-*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualiza SVG de estatísticas do perfil"
+            git push
+          fi
