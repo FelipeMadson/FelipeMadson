@@ -34,6 +34,7 @@ Desenvolvedor de software em **Brasília, DF**, focado em backend, interfaces we
 | Projeto | Descrição | Stack |
 |---|---|---|
 | [Doc Citável](https://github.com/FelipeMadson/doc-citavel-rag) | Busca em regulamentos e PDFs com citação por artigo conferida em código ([avaliação](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md)) | TypeScript, Next.js, PostgreSQL, pgvector |
+| [PG Explain Lens](https://github.com/FelipeMadson/pg-explain-lens) | Explorador visual client-side de planos `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` do PostgreSQL com detecção de gargalos e comparação antes/depois ([demo](https://felipemadson.github.io/pg-explain-lens/)) | TypeScript, React, Vite, Zod, Vitest |
 | [Chamados SLA](https://github.com/FelipeMadson/chamados-sla) | Fila de atendimento priorizada por prazo de SLA com rascunho de resposta e revisão humana ([demo](https://felipemadson.github.io/chamados-sla/)) | Python, FastAPI, PostgreSQL, React, Docker |
 
 ### GitHub Stats
