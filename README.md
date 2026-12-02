@@ -9,7 +9,10 @@
 </picture>
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=800&color=FF6A3D&center=false&vCenter=true&width=640&lines=Backend%2C+APIs+e+PostgreSQL.;Interfaces+em+TypeScript+e+React.;IA+aplicada+com+cita%C3%A7%C3%A3o+conferida." alt="Backend, APIs e PostgreSQL; Interfaces em TypeScript e React; IA aplicada com citação conferida." />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/subtitle-pt-light.svg" />
+    <img src="./assets/subtitle-pt-dark.svg" alt="Backend, APIs e PostgreSQL." />
+  </picture>
 </p>
 
 ### Sobre
