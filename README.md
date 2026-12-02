@@ -44,12 +44,12 @@ Desenvolvedor de software em **Brasília, DF**, focado em backend, interfaces we
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.anuraghazra1.vercel.app/api?username=FelipeMadson&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=FF6A3D&icon_color=FF6A3D&text_color=c9d1d9&ring_color=FF6A3D" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.anuraghazra1.vercel.app/api?username=FelipeMadson&show_icons=true&hide_border=true&include_all_commits=true&bg_color=ffffff&title_color=FF6A3D&icon_color=FF6A3D&text_color=24292f&ring_color=FF6A3D" />
-    <img height="165" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=FelipeMadson&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=FF6A3D&icon_color=FF6A3D&text_color=c9d1d9&ring_color=FF6A3D" alt="GitHub Stats" />
+    <img height="155" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=FelipeMadson&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=FF6A3D&icon_color=FF6A3D&text_color=c9d1d9&ring_color=FF6A3D" alt="GitHub Stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=FelipeMadson&hide_border=true&background=0d1117&ring=FF6A3D&fire=FF6A3D&currStreakLabel=FF6A3D&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=FelipeMadson&hide_border=true&background=ffffff&ring=FF6A3D&fire=FF6A3D&currStreakLabel=FF6A3D&sideLabels=24292f&currStreakNum=24292f&sideNums=24292f&dates=57606a" />
-    <img height="165" src="https://streak-stats.demolab.com?user=FelipeMadson&hide_border=true&background=0d1117&ring=FF6A3D&fire=FF6A3D&currStreakLabel=FF6A3D&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+    <img height="155" src="https://streak-stats.demolab.com?user=FelipeMadson&hide_border=true&background=0d1117&ring=FF6A3D&fire=FF6A3D&currStreakLabel=FF6A3D&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub Streak" />
   </picture>
 </p>
 
