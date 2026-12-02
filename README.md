@@ -14,6 +14,13 @@
 
 Desenvolvo sistemas de busca com citação verificável e automação de operações — usando IA com critério, validação determinística no código e revisão humana onde a decisão exige responsabilidade.
 
+### Áreas & stack
+
+- **Python & FastAPI**: APIs REST com modelagem relacional, regras de SLA, autenticação e testes automatizados.
+- **TypeScript, React & Next.js**: interfaces responsivas, acessíveis por teclado e com estados reais bem cuidados.
+- **PostgreSQL & pgvector**: busca híbrida (`tsvector` + vetor com RRF), migrações versionadas e isolamento de consultas.
+- **IA Aplicada & Qualidade**: RAG com citação validada em código, avaliação reproduzível, Docker e CI no GitHub Actions.
+
 ### O que eu construo
 
 <table>
@@ -46,6 +53,13 @@ Desenvolvo sistemas de busca com citação verificável e automação de operaç
     </td>
   </tr>
 </table>
+
+### Evidências verificáveis
+
+| Projeto | Resultado medido | Fonte |
+|---|---|---|
+| **Doc Citável** | `94,4%` recall@5 (`34/36`), `72,2%` de artigo exato e `100%` de recusa (`8/8`) no conjunto de teste; filtro por PDF zerou citações cruzadas no controle IFCE (`2/10 → 0/10`) | [eval/resultados.md](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md) |
+| **Chamados SLA** | `52` testes na API (`95,99%` de cobertura em PostgreSQL), `43` testes de interface, E2E com Playwright e checagens de segurança (`ruff`, `mypy`, `bandit`, `pip-audit`) no CI | [Actions](https://github.com/FelipeMadson/chamados-sla/actions) · [Demo](https://felipemadson.github.io/chamados-sla/) |
 
 <p align="left">
   <a href="https://www.linkedin.com/in/felipe-madison/">LinkedIn</a> · <a href="mailto:felipemadson190@gmail.com">felipemadson190@gmail.com</a>

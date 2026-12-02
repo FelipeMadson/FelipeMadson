@@ -14,6 +14,13 @@
 
 I build verifiable citation retrieval systems and service operations tools — applying AI with discipline, deterministic code verification, and human review where decisions carry real accountability.
 
+### Focus & stack
+
+- **Python & FastAPI**: REST APIs with relational modeling, SLA rules, authentication, and automated test suites.
+- **TypeScript, React & Next.js**: responsive, keyboard-accessible interfaces with carefully handled real states.
+- **PostgreSQL & pgvector**: hybrid search (`tsvector` + vector RRF), versioned migrations, and query isolation.
+- **Applied AI & Quality**: code-verified RAG citations, reproducible evaluations, Docker, and GitHub Actions CI.
+
 ### What I build
 
 <table>
@@ -46,6 +53,13 @@ I build verifiable citation retrieval systems and service operations tools — a
     </td>
   </tr>
 </table>
+
+### Verifiable evidence
+
+| Project | Measured outcome | Source |
+|---|---|---|
+| **Doc Citável** | `94.4%` recall@5 (`34/36`), `72.2%` exact-article citation, and `100%` abstention (`8/8`) on the test set; per-PDF filtering eliminated cross-document leaks on the IFCE control corpus (`2/10 → 0/10`) | [eval/resultados.md](https://github.com/FelipeMadson/doc-citavel-rag/blob/main/eval/resultados.md) |
+| **Chamados SLA** | `52` API tests (`95.99%` coverage on PostgreSQL), `43` UI tests, Playwright E2E flow, and security checks (`ruff`, `mypy`, `bandit`, `pip-audit`) in CI | [Actions](https://github.com/FelipeMadson/chamados-sla/actions) · [Live Demo](https://felipemadson.github.io/chamados-sla/) |
 
 <p align="left">
   <a href="https://www.linkedin.com/in/felipe-madison/">LinkedIn</a> · <a href="mailto:felipemadson190@gmail.com">felipemadson190@gmail.com</a>
