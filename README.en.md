@@ -55,6 +55,18 @@ Explore PostgreSQL `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` plans, spot bottlen
 
 Prioritize support requests by SLA deadline, with draft replies and human review. `Python` · `FastAPI` · `PostgreSQL` · `React`
 
+#### [LogiTrans — SQL Injection](https://github.com/FelipeMadson/logitrans-sqli-estudo-caso-01)
+
+Security case study (IFB, group work): a SQL-injectable route vs. a fixed route using parameterized queries, with tests. `Python` · `Flask` · `SQLite` · `pytest`
+
+#### [IFB Shopping List](https://github.com/FelipeMadson/compras-ifb)
+
+Mobile shopping app with SQLite, layered architecture, and resilient offline-first sync. `Flutter` · `Dart` · `SQLite` · `Riverpod`
+
+#### [Campus Event Planner](https://github.com/FelipeMadson/campus-event-planner-anne-karoline-felipe-madson)
+
+Console app to manage IFConecta (IFB) events, built as a pair with Anne Sá. `Python`
+
 ### GitHub activity
 
 <picture>
