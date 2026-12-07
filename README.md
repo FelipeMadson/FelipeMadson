@@ -55,6 +55,18 @@ Explora planos `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` do PostgreSQL, aponta g
 
 Prioriza chamados pelo prazo de SLA, com rascunho de resposta e revisão humana. `Python` · `FastAPI` · `PostgreSQL` · `React`
 
+#### [LogiTrans — SQL Injection](https://github.com/FelipeMadson/logitrans-sqli-estudo-caso-01)
+
+Estudo de caso de segurança (IFB, em grupo): rota vulnerável a SQL Injection vs. rota corrigida com consulta parametrizada, com testes. `Python` · `Flask` · `SQLite` · `pytest`
+
+#### [Lista de Compras IFB](https://github.com/FelipeMadson/compras-ifb)
+
+App móvel de compras com SQLite, arquitetura em camadas e sincronização offline-first resiliente. `Flutter` · `Dart` · `SQLite` · `Riverpod`
+
+#### [Planejador de Eventos do Campus](https://github.com/FelipeMadson/campus-event-planner-anne-karoline-felipe-madson)
+
+App de console para gerenciar eventos do IFConecta (IFB), feito em dupla com Anne Sá. `Python`
+
 ### Atividade no GitHub
 
 <picture>
